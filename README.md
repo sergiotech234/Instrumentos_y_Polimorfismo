@@ -1,22 +1,9 @@
-# Instrumentos y polimorfismo
-
-## Descripción
-Ejercicio de Java para practicar herencia, polimorfismo, sobrescritura de métodos, `instanceof` y casting.
-
-## Funcionamiento
-- `Instrumento` contiene el atributo nombre y el método `tocar()`.
-- `Guitarra` y `Bateria` heredan de `Instrumento` y sobrescriben `tocar()` mediante `@Override`.
-- `Bateria` añade el método propio `golpearPlatillo()`.
-- Se crea un array de tipo `Instrumento` con una guitarra, una batería y un instrumento genérico. Se recorre llamando a `tocar()` y utilizando `instanceof` y casting para ejecutar `golpearPlatillo()` únicamente en las baterías.
-- Se incluye un comentario explicando por qué no se puede llamar directamente a `golpearPlatillo()` desde una referencia de tipo `Instrumento`: el compilador solo permite acceder a los métodos definidos en el tipo de la referencia.
-- Se implementa el método estático `presentar(Instrumento i)` y se utiliza con elementos de un `ArrayList`.
-- Se realiza un casting directo de una `Guitarra` a `Bateria` y se captura la `ClassCastException` que se produce.
-
-## Prueba
-La clase `TestInstrumento` comprueba el comportamiento de los instrumentos, el polimorfismo, el uso de `instanceof` y los errores de casting.
-
-## Conceptos importantes
-Herencia, polimorfismo, `@Override`, `instanceof`, casting, `ArrayList` y excepciones.
-
-## Conclusión
-El ejercicio permite comprender cómo trabajar con referencias de una clase padre, acceder a métodos específicos de las subclases y detectar conversiones de tipos incorrectas.
+Crea la clase Instrumento con el atributo nombre, un constructor y el método tocar(). 
+• Guitarra y Bateria extienden Instrumento y sobrescriben tocar() con @Override. 
+• Bateria tiene además un método propio golpearPlatillo().
+• Crea un array de tipo Instrumento con una Guitarra, una Bateria y un Instrumento genérico, y llama a tocar() en cada elemento. 
+• En el mismo recorrido, usa instanceof y casting (o pattern matching) para llamar a golpearPlatillo() solo en las baterías. 
+• Intenta llamar a golpearPlatillo() directamente sobre un elemento del array sin casting, anota el error de compilación y explica en un comentario por qué el compilador no lo permite. Borra después la línea. 
+• Escribe un método estático presentar(Instrumento i) y úsalo con los elementos de un ArrayList. 
+• Convierte una Guitarra guardada en una variable Instrumento a Bateria con un casting directo y captura la ClassCastException que se produce. 
+Clase de prueba: TestInstrumento.
